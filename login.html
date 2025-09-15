@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login & Register</title>
+  <title>Login Page</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -14,8 +14,8 @@
       height: 100vh;
     }
 
-    .container {
-      width: 350px;
+    .login-container {
+      width: 320px;
       background: #fff;
       padding: 25px;
       border-radius: 12px;
@@ -50,58 +50,27 @@
       background: #45a049;
     }
 
-    .toggle {
+    .note {
       text-align: center;
-      margin-top: 12px;
+      margin-top: 10px;
       font-size: 14px;
-    }
-
-    .toggle a {
-      color: #4CAF50;
-      cursor: pointer;
-      text-decoration: none;
-      font-weight: bold;
+      color: #666;
     }
   </style>
 </head>
 <body>
 
-  <div class="container" id="form-container">
-    <!-- Login Form -->
-    <div id="login-form">
-      <h2>Login</h2>
+  <div class="login-container">
+    <h2>Login</h2>
+    <form>
       <input type="text" placeholder="Username" required>
       <input type="password" placeholder="Password" required>
-      <button>Login</button>
-      <div class="toggle">
-        Don’t have an account? <a onclick="showRegister()">Register</a>
-      </div>
-    </div>
-
-    <!-- Register Form -->
-    <div id="register-form" style="display:none;">
-      <h2>Register</h2>
-      <input type="text" placeholder="Username" required>
-      <input type="email" placeholder="Email" required>
-      <input type="password" placeholder="Password" required>
-      <button>Register</button>
-      <div class="toggle">
-        Already have an account? <a onclick="showLogin()">Login</a>
-      </div>
+      <button type="submit">Login</button>
+    </form>
+    <div class="note">
+      Don’t have an account? <a href="#">Register</a>
     </div>
   </div>
-
-  <script>
-    function showRegister() {
-      document.getElementById("login-form").style.display = "none";
-      document.getElementById("register-form").style.display = "block";
-    }
-
-    function showLogin() {
-      document.getElementById("register-form").style.display = "none";
-      document.getElementById("login-form").style.display = "block";
-    }
-  </script>
 
 </body>
 </html>
